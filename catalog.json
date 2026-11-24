@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generated": "2026-11-16T21:26:28Z",
+  "generated": "2026-11-24T06:03:01Z",
   "categories": [
     {
       "id": "agents",
@@ -133,7 +133,7 @@
       "name": "YouTrack (unofficial)",
       "description": "Unofficial YouTrack client: the agile board, issue list, card screen and weekly timesheet inside lich.",
       "publisher": "omartelo",
-      "stars": 0,
+      "stars": 1,
       "repo": "https://github.com/omartelo/youtrack-lich",
       "repoId": 1456107022,
       "license": "MIT",
